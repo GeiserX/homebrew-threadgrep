@@ -11,7 +11,7 @@ brew install GeiserX/threadgrep/threadgrep
 threadgrep "cart empty after login" "session cookie expired"
 ```
 
-It installs the released program on macOS with Apple silicon, and on Linux with an Intel, AMD or ARM processor. The macOS program has no Apple signature.
+It installs the released program on macOS with Apple silicon, and on Linux with an Intel, AMD or ARM processor. The Linux program needs glibc 2.39 or newer, for example Ubuntu 24.04. The macOS program has no Apple signature.
 
 Report a problem in [the issues of threadgrep](https://github.com/GeiserX/threadgrep/issues).
 
