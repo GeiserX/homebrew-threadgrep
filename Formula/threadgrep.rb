@@ -4,25 +4,25 @@
 class Threadgrep < Formula
   desc "Find old AI coding-agent conversations by what was said in them"
   homepage "https://github.com/GeiserX/threadgrep"
-  version "0.1.0"
+  version "0.2.0"
   license "GPL-3.0-or-later"
 
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/GeiserX/threadgrep/releases/download/v0.1.0/threadgrep-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "6bd501e5360e9763ab407c13b0c98575c98eec25701308a8f91017901c98d6ae"
+      url "https://github.com/GeiserX/threadgrep/releases/download/v0.2.0/threadgrep-v0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "b22cebc45ebfa7cb344ef19a32a69382188a0b2be9d65f7cdf752565ed22edb4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/GeiserX/threadgrep/releases/download/v0.1.0/threadgrep-v0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "9f000c5e5325ec49be040c50bb822bbc585e7dc7ba2b7f115fbdf87d5e39925c"
+      url "https://github.com/GeiserX/threadgrep/releases/download/v0.2.0/threadgrep-v0.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7d29b86b721fb56aefa31f4b5050366e1c3f064e344b805cbfb57ff0f9925325"
     end
     on_intel do
-      url "https://github.com/GeiserX/threadgrep/releases/download/v0.1.0/threadgrep-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7e079d4c0b08807137ec6cb730b1d69a897091e03ebbda3688b112241e287d9b"
+      url "https://github.com/GeiserX/threadgrep/releases/download/v0.2.0/threadgrep-v0.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "713fa429a67c8ead2c9e95d8e13836b5bac3c67a4e96382b9c3ef27407590d9d"
     end
   end
 
